@@ -1,0 +1,14 @@
+Cluster 0:
+Premium customers
+
+Cluster 1:
+Give discounts
+
+Cluster 2:
+Affordable products
+
+Cluster 3:
+Bundle offers
+
+Cluster 4:
+Student offers

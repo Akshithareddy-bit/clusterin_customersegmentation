@@ -1,0 +1,11 @@
+Customer_Name,Gender,Age,AnnualIncomeINR,SpendingScore,Recency,Frequency,Monetary,Cluster
+Rahul Sharma,Male,19,500000,39,30,4,500000,2
+Priya Reddy,Female,21,800000,81,29,9,800000,4
+Arjun Kumar,Male,20,350000,6,28,1,350000,2
+Sneha Patel,Female,23,1200000,77,27,8,1200000,0
+Vikram Singh,Male,31,1500000,40,26,5,1500000,1
+Ananya Gupta,Female,22,900000,76,25,8,900000,4
+Kiran Rao,Male,35,1800000,35,24,4,1800000,1
+Sai Teja,Male,28,1100000,72,23,8,1100000,3
+Akash Verma,Male,30,1700000,55,22,6,1700000,1
+Neha Joshi,Female,27,1300000,65,21,7,1300000,3
